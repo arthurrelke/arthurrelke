@@ -8,7 +8,6 @@ Architecture & Urban Planning undergrad (UFMT, expected Jun 2027) working with t
 ## Selected work
 
 - **[IndAc-CIAP-](https://github.com/arthurrelke/IndAc-CIAP-)** — Spatial accessibility analysis in Cuiabá with Python/NetworkX across 16,684 households in 19 census tracts. Lead author, 8th CIAP paper.
-- **[Plataforma-Digital-EPURA](https://github.com/arthurrelke/Plataforma-Digital-EPURA)** — Interactive web map of vacant lots and urban data for Cuiabá (ÉPURA/UFMT).
 - **[portfolio](https://github.com/arthurrelke/portfolio)** — Personal site: GIS, spatial data analysis and urban projects.
 
 ## Research & experience
